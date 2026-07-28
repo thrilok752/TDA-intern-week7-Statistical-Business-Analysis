@@ -1,0 +1,26 @@
+STATISTICAL HYPOTHESIS TEST RESULTS
+==================================================
+
+Hypothesis Test 1
+-------------------------
+Test: Independent T-Test
+Variables: Online Ad Spend vs Sales Revenue
+T-Statistic: 78.3996
+P-Value: 0.0000
+Conclusion: Reject Null Hypothesis
+
+Hypothesis Test 2
+-------------------------
+Test: One-Way ANOVA
+Variables: Marketing Budget Across Seasons
+F-Statistic: 1.0744
+P-Value: 0.3585
+Conclusion: Fail to Reject Null Hypothesis
+
+Hypothesis Test 3
+-------------------------
+Test: Independent T-Test
+Variables: Conversion Rate vs Sales Revenue
+T-Statistic: 7.2279
+P-Value: 0.0000
+Conclusion: Reject Null Hypothesis
